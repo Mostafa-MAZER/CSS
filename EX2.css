@@ -1,0 +1,16 @@
+h1{
+    font-weight: bold;
+}
+.container{
+    border: 2px solid black;
+    background-color: gray;
+    padding: 20px;
+    width: 400px;
+}
+li{
+    background-color: lightgray;
+    padding: 10px 15px;
+    margin: 8px 0px;
+    border-radius: 10px;
+    list-style-position: inside;
+}

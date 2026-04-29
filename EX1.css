@@ -1,0 +1,38 @@
+*{
+    font-family: Verdana;
+}
+h1{
+    color: blue;
+}
+h2{
+    color: blue;
+}
+.info{
+    font-style: italic;
+}
+.important{
+    color: red;
+    font-weight: bold;
+}
+div{
+    background-color: lightgray;
+}
+ul{
+    color: green;
+}
+h2 + p{
+    text-decoration: underline;
+}
+ul li:first-child{
+    font-weight: bold;
+}
+ul li:last-child{
+    color: orange;
+    font-style: italic;
+}
+a{
+    color: violet;
+}
+a:hover{
+    color: red;
+}

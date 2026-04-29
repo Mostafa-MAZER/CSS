@@ -1,0 +1,58 @@
+h1{
+    color: darkblue;
+    text-align: center;
+}
+p{
+    font-family: Arial, Verdana;
+    font-size: 16px;
+}
+img{
+    border-radius: 15px;
+    box-shadow: 6px 6px 25px rgba(0, 0, 0, 0.5);
+}
+img:hover{
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+ul{
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 10px;
+}
+ul li a{
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: black;
+}
+ul li a:hover{
+    background-color: orange;
+    color: white;
+}
+ul li a.actif{
+    border-radius: 15px;
+    box-shadow: 6px 6px 25px rgba(0, 0, 0, 0.5);
+    background-color: green;
+    color: white;
+}
+*{
+    background-color: lightgray;
+    font-family: Arial, Verdana;
+    
+}
+button:hover{
+    background-color: orange;
+    color: white;
+}
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 10px;
+}
+footer {
+    background-color: #f0f0f0;
+    text-align: center;
+    padding: 15px;
+}
